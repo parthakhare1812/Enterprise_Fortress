@@ -1,0 +1,7 @@
+boto3
+presidio-analyzer
+presidio-anonymizer
+locust
+scipy
+numpy
+slack_sdk
